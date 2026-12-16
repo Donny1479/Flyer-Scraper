@@ -1,0 +1,12 @@
+{
+  "week_start": "2026-12-10",
+  "scan_date": "2026-12-16",
+  "source": "SmartCanucks",
+  "retailers": 15,
+  "pages": 395,
+  "offers": 149,
+  "tim_hortons": 13,
+  "exact_pages_verified": 76,
+  "missing_flyers": [],
+  "methodology": "All available primary flyer pages OCR-screened, with candidate offer panels reviewed visually. Selected unclear offers rechecked at native resolution. Exact live page main-image and image bytes verified for every included offer page. Date-specific and points-only conditions kept without imputing prices."
+}
